@@ -46,7 +46,7 @@ PhD candidate at the University of Alberta (Neuromuscular Control & Biomechanics
   <details><summary>Earlier versions (2)</summary>
 
   - **Fathian R**, Khandan A, Ho C, Rouhani H. Estimating push phase duration of wheelchair propulsion using hand mounted IMU. *Topics in Spinal Cord Injury Rehabilitation 29(Suppl):233; 10th National Spinal Cord Injury Conference, Toronto. Student Competition (Technology Innovation), 2nd Place Award*, 2023. [poster](https://rfathian.github.io/assets/pushphase.jpg)
-  - **Fathian R**, Noamani A, Ho C, Rouhani H. Manual wheelchair stroke time estimation using hand-mounted sensor. *CSME International Congress, Charlottetown; Progress in Canadian Mechanical Engineering vol. 4*, 2021.
+  - **Fathian R**, Noamani A, Ho C, Rouhani H. Manual wheelchair stroke time estimation using hand-mounted sensor. *CSME International Congress, Charlottetown; Progress in Canadian Mechanical Engineering vol. 4*, 2021. [open access](https://librarydocs.vre3.upei.ca/islandora/object/csme2021%3A11)
 
   </details>
 
