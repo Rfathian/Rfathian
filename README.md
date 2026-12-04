@@ -9,6 +9,7 @@ PhD candidate at the University of Alberta (Neuromuscular Control & Biomechanics
 
 | Project | Venue | Links |
 |---|---|---|
+| **Wheelchair propulsion patterns from a single hand-worn IMU.** Four patterns from wavelet features and SVM/MLP; 95% accuracy on unseen people. | J NeuroEng Rehabil 2026 | [Project page](https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/) · [Paper](https://doi.org/10.1186/s12984-025-01823-5) |
 | **Wheelchair propulsion event detection from a single hand-worn IMU.** Hand contact and release from one hand IMU, with a wavelet detector that adapts to propulsion speed. | IEEE JBHI 2024 | [Project page](https://github.com/Rfathian/wheelchair-propulsion-events-jbhi-2024) · [Paper](https://doi.org/10.1109/JBHI.2024.3407525) |
 | **Countermovement jump height from a single sacrum-mounted IMU.** With and without arm swing, against a force plate and motion capture. | Sports Biomechanics 2022 | [Project page](https://rfathian.github.io/IMU-Countermovement-Jump/) · [Paper](https://doi.org/10.1080/14763141.2022.2032296) |
 | **Sentinel lymph node metastasis prediction with TabNet.** Preoperative features, 1,832 breast cancer patients. | Scientific Reports 2024 | [Project page](https://github.com/Rfathian/breast-cancer-sln-tabnet-2024) · [Paper](https://doi.org/10.1038/s41598-024-51244-y) |
