@@ -3,23 +3,23 @@
 Wearable sensors and machine learning for human movement, rehabilitation, sport and healthcare.
 PhD candidate at the University of Alberta (Neuromuscular Control & Biomechanics Lab).
 
-**Research, with images and filters: [rfathian.github.io](https://rfathian.github.io/)** · [Website](https://www.raminfathian.com) · [Google Scholar](https://scholar.google.com/citations?user=jAjtxlgAAAAJ) · [ORCID](https://orcid.org/0000-0003-3157-7315) · [LinkedIn](https://www.linkedin.com/in/rfathian/)
+**Research, with images and filters: [rfathian.github.io](https://rfathian.github.io/)** Â· [Website](https://www.raminfathian.com) Â· [Google Scholar](https://scholar.google.com/citations?user=jAjtxlgAAAAJ) Â· [ORCID](https://orcid.org/0000-0003-3157-7315) Â· [LinkedIn](https://www.linkedin.com/in/rfathian/)
 
 
 #### Manual wheelchair propulsion
 
 - **Monitoring wheelchair propulsion patterns: feasibility and validity of using wearable sensors**  
-  **Fathian R**, Khandan A, Rahmanifar N, Ho C, Rouhani H. *Journal of NeuroEngineering and Rehabilitation 23:14*, 2026. [Paper](https://doi.org/10.1186/s12984-025-01823-5) · [Project page](https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/)
+  **Fathian R**, Khandan A, Rahmanifar N, Ho C, Rouhani H. *Journal of NeuroEngineering and Rehabilitation 23:14*, 2026. [Paper](https://doi.org/10.1186/s12984-025-01823-5) Â· [Project page](https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/)
   <details><summary>Earlier version (1)</summary>
 
   - **Fathian R**, Khandan A, Ho C, Rouhani H. Classifying manual wheelchair propulsion over-rim and under-rim techniques. *Canadian Society for Biomechanics Conference, Edmonton*, 2024.
 
   </details>
 - **Feasibility and validity of wearable sensors for monitoring temporal parameters in manual wheelchair propulsion**  
-  **Fathian R**, Khandan A, Rahmanifar N, Ho C, Rouhani H. *IEEE Journal of Biomedical and Health Informatics 28(9):5239–5246*, 2024. [Paper](https://doi.org/10.1109/JBHI.2024.3407525) · [Project page](https://rfathian.github.io/wheelchair-propulsion-events-jbhi-2024/)
+  **Fathian R**, Khandan A, Rahmanifar N, Ho C, Rouhani H. *IEEE Journal of Biomedical and Health Informatics 28(9):5239â€“5246*, 2024. [Paper](https://doi.org/10.1109/JBHI.2024.3407525) Â· [Project page](https://rfathian.github.io/wheelchair-propulsion-events-jbhi-2024/)
   <details><summary>Earlier versions (2)</summary>
 
-  - **Fathian R**, Khandan A, Ho C, Rouhani H. Estimating push phase duration of wheelchair propulsion using hand mounted IMU. *Topics in Spinal Cord Injury Rehabilitation 29(Suppl):233; 10th National Spinal Cord Injury Conference, Toronto. Student Competition (Technology Innovation), 2nd Place Award*, 2023. [poster](assets/pushphase.jpg)
+  - **Fathian R**, Khandan A, Ho C, Rouhani H. Estimating push phase duration of wheelchair propulsion using hand mounted IMU. *Topics in Spinal Cord Injury Rehabilitation 29(Suppl):233; 10th National Spinal Cord Injury Conference, Toronto. Student Competition (Technology Innovation), 2nd Place Award*, 2023. [poster](https://rfathian.github.io/assets/pushphase.jpg)
   - **Fathian R**, Noamani A, Ho C, Rouhani H. Manual wheelchair stroke time estimation using hand-mounted sensor. *CSME International Congress, Charlottetown; Progress in Canadian Mechanical Engineering vol. 4*, 2021.
 
   </details>
@@ -29,9 +29,9 @@ PhD candidate at the University of Alberta (Neuromuscular Control & Biomechanics
 - **A novel approach to assessing ice skating sprint performance using wearable sensors**  
   Khandan A, **Fathian R**, Chiu LZF, Carey JP, Rouhani H. *Annals of Biomedical Engineering*, 2026. [Paper](https://doi.org/10.1007/s10439-026-04146-1)
 - **Variation of kinematic metrics with perceived fatigue in ice skating measured using wearable sensors**  
-  Khandan A, **Fathian R**, Carey JP, Rouhani H. *Journal of Strength and Conditioning Research 39(10):e1178–e1187*, 2025. [Paper](https://doi.org/10.1519/JSC.0000000000005181)
+  Khandan A, **Fathian R**, Carey JP, Rouhani H. *Journal of Strength and Conditioning Research 39(10):e1178â€“e1187*, 2025. [Paper](https://doi.org/10.1519/JSC.0000000000005181)
 - **Assessment of countermovement jump with and without arm swing using a single inertial measurement unit**  
-  **Fathian R**, Khandan A, Chiu LZF, Rouhani H. *Sports Biomechanics 23(11):2390–2407*, 2024. [Paper](https://doi.org/10.1080/14763141.2022.2032296) · [Project page](https://rfathian.github.io/IMU-Countermovement-Jump/)
+  **Fathian R**, Khandan A, Chiu LZF, Rouhani H. *Sports Biomechanics 23(11):2390â€“2407*, 2024. [Paper](https://doi.org/10.1080/14763141.2022.2032296) Â· [Project page](https://rfathian.github.io/IMU-Countermovement-Jump/)
   <details><summary>Earlier versions (4)</summary>
 
   - **Fathian R**. Biomechanical assessment of countermovement jumping using wearable technologies. *MSc thesis, University of Alberta*, 2020. [doi](https://doi.org/10.7939/r3-21he-zc95)
@@ -60,7 +60,7 @@ PhD candidate at the University of Alberta (Neuromuscular Control & Biomechanics
 #### Wearables for health and daily life
 
 - **Face touch monitoring using an instrumented wristband using dynamic time warping and k-nearest neighbours**  
-  **Fathian R**, Phan S, Ho C, Rouhani H. *PLOS ONE 18(2):e0281778*, 2023. [Paper](https://doi.org/10.1371/journal.pone.0281778) · [Project page](https://rfathian.github.io/face-touch-wristband-plosone-2023/)
+  **Fathian R**, Phan S, Ho C, Rouhani H. *PLOS ONE 18(2):e0281778*, 2023. [Paper](https://doi.org/10.1371/journal.pone.0281778) Â· [Project page](https://rfathian.github.io/face-touch-wristband-plosone-2023/)
   <details><summary>Earlier version (1)</summary>
 
   - **Fathian R**, Phan S, Ho C, Rouhani H. A wearable sensor to detect face touch and prevent spread of infection. *CSME International Congress, Edmonton*, 2022. [doi](https://doi.org/10.7939/r3-6mgq-zh93)
@@ -78,7 +78,7 @@ PhD candidate at the University of Alberta (Neuromuscular Control & Biomechanics
 - **Tabular foundation models for preoperative prediction of sentinel lymph node metastasis in breast cancer**  
   **Fathian R**. *Manuscript in preparation*, 2026. [Project page](https://github.com/Rfathian/sln-tabular-foundation-models)
 - **Prediction of sentinel lymph node metastasis in breast cancer patients based on preoperative features: a deep machine learning approach**  
-  Shahriarirad R, Meshkati Yazd SM, **Fathian R**, Fallahi M, Ghadiani Z, Nafissi N. *Scientific Reports 14:1351*, 2024. [Paper](https://doi.org/10.1038/s41598-024-51244-y) · [Project page](https://github.com/Rfathian/breast-cancer-sln-tabnet-2024)
+  Shahriarirad R, Meshkati Yazd SM, **Fathian R**, Fallahi M, Ghadiani Z, Nafissi N. *Scientific Reports 14:1351*, 2024. [Paper](https://doi.org/10.1038/s41598-024-51244-y) Â· [Project page](https://github.com/Rfathian/breast-cancer-sln-tabnet-2024)
 - **Experts employ a target-locking behaviour in laparoscopic surgery**  
   Aghazadeh F, **Fathian R**, Zheng B, Tavakoli M, Rouhani H. *CSME International Congress, Edmonton*, 2022. [doi](https://doi.org/10.7939/r3-1jyw-eq10)
 
